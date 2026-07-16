@@ -49,7 +49,7 @@ cleanmymac analyze
 | Command | Description |
 |---|---|
 | `clean` | Runs all clean categories at once: system junk, dev-tools junk, and trash |
-| `clean dev-tools` | Clears cached packages and build files left by developer tools: Homebrew, npm, Yarn, pnpm, pip, Cargo, Go, CocoaPods, Docker, VS Code, JetBrains, Maven, Gradle, Poetry, uv, Bun, Deno, and mise |
+| `clean dev` | Clears cached packages and build files left by developer tools: Homebrew, npm, Yarn, pnpm, pip, Cargo, Go, CocoaPods, Docker, VS Code, JetBrains, Maven, Gradle, Poetry, uv, Bun, Deno, and mise |
 | `clean junk` | Clears user logs, Xcode DerivedData, Device Support, Module Cache, Documentation Cache, and other Xcode-related junk |
 | `clean trash` | Empties the system trash and mounted-volume trash bins |
 | `clean --force` | Deletes immediately, skipping the confirmation prompt |
@@ -98,5 +98,9 @@ For other questions, contact [MacPaw Support](https://support.macpaw.com).
 ## License
 
 CleanMyMac CLI is proprietary software owned by MacPaw Way Ltd.
+
 © 2026 MacPaw Way Ltd. All rights reserved.
-The use of this software is subject to the terms and conditions set forth in the End User License Agreement [LICENSE](LICENSE) attached to this repository and [Privacy Policy](https://macpaw.com/legal/cleanmymac-privacy-policy) available at https://macpaw.com/legal/cleanmymac-privacy-policy. By using this software, you agree to be bound by the terms of that license and the Privacy Policy.
+
+The use of this software is subject to the terms and conditions set forth in the End User License Agreement [LICENSE](LICENSE) attached to this repository and [Privacy Policy](https://macpaw.com/legal/cleanmymac-privacy-policy) available at https://macpaw.com/legal/cleanmymac-privacy-policy. 
+
+By using this software, you agree to be bound by the terms of that license and the Privacy Policy.
