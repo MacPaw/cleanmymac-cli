@@ -14,7 +14,7 @@
   />
 </p>
 <p align="center">
-  <em>🩷 Built and used daily by the CleanMyMac team on our own Macs. Every screenshot in this README comes from a real terminal session🩷</em>
+  <em>🩷 Built and used daily by the CleanMyMac team on our own Macs🩷</em>
   
 </p>
 
